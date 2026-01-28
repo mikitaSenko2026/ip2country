@@ -1,0 +1,17 @@
+start_ip,end_ip,country,city
+1.0.0.0,1.0.0.255,AU,Sydney
+1.0.1.0,1.0.3.255,CN,Fuzhou
+1.0.4.0,1.0.7.255,AU,Melbourne
+2.16.0.0,2.16.255.255,FR,Paris
+2.17.0.0,2.17.255.255,FR,Lyon
+2.22.0.0,2.22.255.255,GB,London
+8.8.8.0,8.8.8.255,US,Mountain View
+8.8.4.0,8.8.4.255,US,Mountain View
+34.0.0.0,34.255.255.255,US,Kansas City
+77.88.0.0,77.88.255.255,RU,Moscow
+104.16.0.0,104.31.255.255,US,San Francisco
+142.250.0.0,142.250.255.255,US,Mountain View
+151.101.0.0,151.101.255.255,US,San Francisco
+172.217.0.0,172.217.255.255,US,Mountain View
+185.199.108.0,185.199.111.255,US,San Francisco
+192.168.0.0,192.168.255.255,PRIVATE,Local Network

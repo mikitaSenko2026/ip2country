@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - RATE_LIMITER_TYPE=redis
+      - RATE_LIMIT_RPS=10
+      - REDIS_URL=redis://redis:6379
+      - DATASOURCE_TYPE=csv
+      - DATASOURCE_PATH=/app/data/ip_database.csv
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
